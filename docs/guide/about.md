@@ -126,7 +126,7 @@ Here are some great reasons to start adopting Sigma within your security detecti
 
 ### Design Philosophy
 
-The Sigma standard was designed to support basic search queries, and only a few common correlations (Eg. sum / count), covering more tha 90% of the day-to-day needs of detection strategies. This trade off was made to ensure the ability to share detections across all sorts of security environments.
+The Sigma standard was designed to support basic search queries, and only a few common correlations (Eg. sum / count), covering more than 90% of the day-to-day needs of detection strategies. This trade off was made to ensure the ability to share detections across all sorts of security environments.
 
 ## History
 
@@ -164,9 +164,9 @@ Sigma aims at being a generic signature format for all kinds of log data, wherea
 
 ## Contributing
 
-If you want to contribute to the project, you are more then welcome! There are numerous ways to help this project:
+If you want to contribute to the project, you are more than welcome! There are numerous ways to help this project:
 
-- **Provide Feedback**<br />Use Sigma and tell us what works, and what doesnt. This includes:
+- **Provide Feedback**<br />Use Sigma and tell us what works, and what doesn't. This includes:
   - **False Positives** _(New Issues)_<br />Detections that don't detect the behaviour it's intended to, or
   - **True Negatives** _(New PRs)_<br />Detections that don't quite detect all the strategies intended.
   - **Bugs in Tooling** _(New Issues)_<br />If you encounter any errors in `sigma-cli`, or any other supported tool, please feel free to lodge a fully detailed issue (including stack trace and expected behaviour).<br/><br/>
